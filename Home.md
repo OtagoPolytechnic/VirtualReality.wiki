@@ -5,3 +5,4 @@ Welcome to the VirtualReality wiki!
 * Installed Pupil Labs Capture and Player
 * Assembled Windows 10 PC
 * Installed Oculus Rift
+* Documentation
